@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual Environment
+Lib/
+Include/
+Scripts/
+share/
+pyvenv.cfg
+
+# Environment variables
+.env
+
+# VS Code
+.vscode/
+
+# Outputs
+outputs/
+
+# System files
+.DS_Store
+Thumbs.db
